@@ -1,8 +1,8 @@
 /* Fox Automotive Care: content, contact details, hours, booking form. */
 (() => {
 /* ===== BEFORE LAUNCH: shop details =====
-   Phone, email and address are from the owner. Hours are still
-   placeholders. Fill these in and the
+   Phone, email, address and hours are from the owner (Google listing).
+   Change them here and the
    header, booking panel, visit section, open-now badge and today marker all
    update from this one block. See NOTES.md. */
 const SHOP = {
@@ -13,7 +13,7 @@ const SHOP = {
   maps: "https://maps.app.goo.gl/LHeb7ea3HoqrNjSS8",
   review: "https://maps.app.goo.gl/LHeb7ea3HoqrNjSS8",
   // 0 = Sunday ... 6 = Saturday; null = closed. 24h "HH:MM".
-  hours: [null, ["08:00","18:00"], ["08:00","18:00"], ["08:00","18:00"], ["08:00","18:00"], ["08:00","18:00"], ["09:00","14:00"]]
+  hours: [null, ["10:00","19:00"], ["10:00","19:00"], ["10:00","19:00"], ["10:00","19:00"], ["10:00","19:00"], ["11:00","17:00"]]
 };
 
 const $ = s => document.querySelector(s);
@@ -87,12 +87,14 @@ $("#yr").textContent = new Date().getFullYear();
 /* hours + open now */
 const days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 const fmt = t => { let [h,mm] = t.split(":").map(Number); const ap = h >= 12 ? "pm" : "am"; h = h % 12 || 12; return h + ":" + String(mm).padStart(2,"0") + ap; };
-const now = new Date(), today = now.getDay();
+// Use the shop's own clock (Eastern), not the visitor's.
+const shopNow = () => { try { const p = Object.fromEntries(new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",weekday:"short",hour:"numeric",minute:"numeric",hourCycle:"h23"}).formatToParts(new Date()).map(x=>[x.type,x.value])); return {day:["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].indexOf(p.weekday), mins:(+p.hour%24)*60 + +p.minute}; } catch(e) { const d = new Date(); return {day:d.getDay(), mins:d.getHours()*60+d.getMinutes()}; } };
+const now = new Date(), S = shopNow(), today = S.day;
 const order = [1,2,3,4,5,6,0];
 $("#hours").innerHTML = order.map(d => { const h = SHOP.hours[d]; return `<div${d===today?' class="today"':""}><span class="d">${days[d]}${d===today?'<span class="tag">Today</span>':""}</span><span class="t">${h ? fmt(h[0]) + "–" + fmt(h[1]) : "Closed"}</span></div>`; }).join("");
 const th = SHOP.hours[today];
 if (th) {
-  const mins = now.getHours()*60 + now.getMinutes();
+  const mins = S.mins;
   const [o1,o2] = th[0].split(":").map(Number), [c1,c2] = th[1].split(":").map(Number);
   if (mins >= o1*60+o2 && mins < c1*60+c2) $("#openStatus").textContent = "Open today until " + fmt(th[1]);
 }
