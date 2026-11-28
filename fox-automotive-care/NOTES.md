@@ -23,8 +23,9 @@ fox-automotive-care/
   js/site.js              shop details (one block), content arrays, hours and
                           open-now badge, booking form
   DESIGN-PHILOSOPHY.md    the SaaS references this draws on, with sources (not published)
-  img/brand/fox-logo.png  full logo, red recoloured to orange, transparent
-  img/brand/fox-mark.png  fox and swoosh only, for the header and footer
+  img/brand/fox-logo.svg  full logo, vector (used on the page)
+  img/brand/fox-mark.svg  fox and swoosh only, vector, for the header and footer
+  img/brand/fox-logo.png  original raster logo, kept for og:image only
   img/brand/favicon-*.png 32 / 180 / 512, from the mark on white
 ```
 
@@ -47,6 +48,25 @@ not an added colour.
 `#FF5500` on white is about 3:1 contrast. That is fine for fills and large
 type but not for small text, so the orange never carries small text: buttons
 are black text on orange.
+
+## The vector logo
+
+The owner's logo only existed as a 325px raster, which looked soft when
+scaled. `fox-logo.svg` and `fox-mark.svg` were traced from it with potrace: the
+black and orange layers were split by colour, upscaled 8x and traced
+separately. The small "AUTOMOTIVE CARE" line was too small to trace cleanly, so
+it was rebuilt as outlines from Poppins Regular, spaced to the original width.
+If the owner has the original vector file, swap it in.
+
+## Colour balance (second pass)
+
+The owner asked for more orange and less black outlining. Structural rules are
+now 1px light grey; orange carries the accents: 3px header and footer rules,
+2px orange tops on each grid, orange buttons and outlines, orange icons, the
+orange inspection header, an orange "at a glance" strip and an orange
+"Not sure what it needs?" tile. The second half of the headline is orange
+(large type, so 3:1 is acceptable). The hours list highlights today as a full
+orange row with a white TODAY tag (real elements, not a pseudo-element).
 
 ## Before it goes live
 

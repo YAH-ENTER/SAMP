@@ -54,7 +54,7 @@ const services = [
   ["tire","Tires, alignment and balancing","Mounting, balancing, rotation and precision alignment to reduce wear and improve tracking.","Rotation · Balance · Alignment · TPMS"],
   ["inspect","Pre-purchase inspection","An independent, multi-point evaluation before you commit to a used vehicle.","Road test · Scan · Written report"]
 ];
-$("#svcGrid").innerHTML = services.map(s => `<article class="svc"><svg viewBox="0 0 24 24" aria-hidden="true">${I[s[0]]}</svg><h3>${s[1]}</h3><p>${s[2]}</p><div class="tags">${s[3]}</div></article>`).join("") + `<article class="svc cta2"><div><h3>Not sure what it needs?</h3><p style="margin-top:12px">Describe the symptom. We will diagnose it and explain the fix before any work begins.</p></div><a class="btn o" href="#book" style="align-self:flex-start">Describe the issue <span class="arrow">→</span></a></article>`;
+$("#svcGrid").innerHTML = services.map(s => `<article class="svc"><svg viewBox="0 0 24 24" aria-hidden="true">${I[s[0]]}</svg><h3>${s[1]}</h3><p>${s[2]}</p><div class="tags">${s[3]}</div></article>`).join("") + `<article class="svc cta2"><div><h3>Not sure what it needs?</h3><p style="margin-top:12px">Describe the symptom. We will diagnose it and explain the fix before any work begins.</p></div><a class="btn k" href="#book" style="align-self:flex-start">Describe the issue <span class="arrow">→</span></a></article>`;
 $("#bService").innerHTML = '<option value="">Select a service</option>' + services.map(s => `<option>${s[1]}</option>`).join("") + "<option>Not sure. Diagnose it.</option>";
 
 const steps = [
@@ -89,7 +89,7 @@ const days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Satur
 const fmt = t => { let [h,mm] = t.split(":").map(Number); const ap = h >= 12 ? "pm" : "am"; h = h % 12 || 12; return h + ":" + String(mm).padStart(2,"0") + ap; };
 const now = new Date(), today = now.getDay();
 const order = [1,2,3,4,5,6,0];
-$("#hours").innerHTML = order.map(d => { const h = SHOP.hours[d]; return `<div class="${d===today?"today":""}"><span>${days[d]}</span><span>${h ? fmt(h[0]) + "–" + fmt(h[1]) : "Closed"}</span></div>`; }).join("");
+$("#hours").innerHTML = order.map(d => { const h = SHOP.hours[d]; return `<div${d===today?' class="today"':""}><span class="d">${days[d]}${d===today?'<span class="tag">Today</span>':""}</span><span class="t">${h ? fmt(h[0]) + "–" + fmt(h[1]) : "Closed"}</span></div>`; }).join("");
 const th = SHOP.hours[today];
 if (th) {
   const mins = now.getHours()*60 + now.getMinutes();
