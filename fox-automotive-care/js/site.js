@@ -1,13 +1,13 @@
 /* Fox Automotive Care: content, contact details, hours, booking form. */
 (() => {
 /* ===== BEFORE LAUNCH: shop details =====
-   Every value below is a placeholder. The Maps link could not be read at
-   build time, so nothing here came from the owner. Fill these in and the
+   Phone and email are from the owner. Address and hours are still
+   placeholders (the Maps link could not be read at build time). Fill these in and the
    header, booking panel, visit section, open-now badge and today marker all
    update from this one block. See NOTES.md. */
 const SHOP = {
-  phone: "(000) 000-0000",
-  email: "service@example.com",
+  phone: "(571) 717-4117",
+  email: "mfox@foxautomotivecare.com",
   street: "Street address",
   city: "City, ST 00000",
   maps: "https://maps.app.goo.gl/LHeb7ea3HoqrNjSS8",
