@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="JAKT">
+  <rect width="48" height="48" fill="#0f2240"/>
+  <rect y="42" width="48" height="6" fill="#5b6b3f"/>
+  <path d="M19.5 8 L9 38" stroke="#fff" stroke-width="3" stroke-linecap="square"/>
+  <path d="M28.5 8 L39 38" stroke="#fff" stroke-width="3" stroke-linecap="square"/>
+  <path d="M24 10 V14 M24 19 V24.5 M24 29.5 V37" stroke="#b9c79a" stroke-width="2.6" stroke-linecap="butt"/>
+</svg>
