@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fox Automotive Care</title>
+<meta name="description" content="Fox Automotive Care is a full-service automotive repair facility. Computerized diagnostics, engine, transmission, brakes, electrical, climate control and scheduled maintenance for all makes and models.">
+<meta name="theme-color" content="#FF5500">
+<!-- Sample build. noindex until the owner signs off and it moves to its own
+     domain. On launch: remove this line, uncomment canonical / og:url. -->
+<meta name="robots" content="noindex, nofollow">
+<!-- <link rel="canonical" href="https://www.DOMAIN.com/"> -->
+<!-- <meta property="og:url" content="https://www.DOMAIN.com/"> -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fox Automotive Care">
+<meta property="og:description" content="Full-service automotive repair for all makes and models.">
+<meta property="og:image" content="img/brand/fox-logo.png">
+<link rel="icon" href="img/brand/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="img/brand/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Fox Automotive Care home"><img src="img/brand/fox-mark.png" alt="" width="49" height="40"><span>FOX <b>/</b> Automotive Care</span></a>
+    <nav class="links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#standards">Standards</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="btn call" href="tel:" data-tel>Call the shop</a>
+    <a class="btn k" href="#book">Book a service</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="status"><span class="dot" aria-hidden="true"></span><span id="openStatus">Full-service automotive repair</span></div>
+    <h1>Automotive care, engineered around your vehicle.</h1>
+    <p class="lede">Fox Automotive Care is a full-service repair facility. We diagnose, maintain and repair all makes and models, then show you exactly what we found.</p>
+    <div class="cta">
+      <a class="btn o" href="#book">Book a service <span class="arrow">→</span></a>
+      <a class="btn" href="#services">View services</a>
+    </div>
+
+    <div class="panel" role="img" aria-label="Sample digital inspection report showing six vehicle systems: five pass, one to monitor.">
+      <div class="ptop"><strong>Digital inspection</strong><span class="mono">2021 Toyota Highlander · 48,210 mi · RO 10482</span></div>
+      <div class="scan" aria-hidden="true"></div>
+      <div class="rows" id="rows"></div>
+      <div class="sum">
+        <div>
+          <div class="label">Systems passing</div>
+          <div class="big">5<small>/6</small></div>
+        </div>
+        <div class="meter" aria-hidden="true"><i style="width:83.3%"></i><i style="width:16.7%"></i></div>
+        <div class="kv">
+          <div><span>Recommended</span><span>Front brake pads</span></div>
+          <div><span>Next service</span><span>52,000 mi</span></div>
+          <div><span>Report sent</span><span>Text + email</span></div>
+        </div>
+      </div>
+    </div>
+    <p class="sample">Sample report. Every vehicle we service receives a written inspection like this one.</p>
+  </div>
+</section>
+
+<section class="strip" aria-label="At a glance">
+  <div>All makes and models.<span>Domestic, Asian and European vehicles.</span></div>
+  <div>Written estimates.<span>Approved by you before work begins.</span></div>
+  <div>Digital reports.<span>Findings documented system by system.</span></div>
+  <div>Plain language.<span>Clear explanations, no jargon.</span></div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head">
+      <h2>Every system. One facility.</h2>
+      <p class="lede">From routine maintenance to complex drivability faults, each service follows a documented procedure and manufacturer specifications.</p>
+    </div>
+    <div class="grid" id="svcGrid"></div>
+  </div>
+</section>
+
+<section class="band" id="process">
+  <div class="wrap">
+    <div class="head">
+      <h2>A clear process, from intake to delivery.</h2>
+      <p class="lede">You know what is happening with your vehicle at every stage. Nothing is repaired without your approval.</p>
+    </div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band" id="standards">
+  <div class="wrap">
+    <div class="head">
+      <h2>Built on standards, not guesswork.</h2>
+      <p class="lede">Precision is a habit. These are the principles behind every repair order we write.</p>
+    </div>
+    <div class="std">
+      <div class="logo"><img src="img/brand/fox-logo.png" alt="Fox Automotive Care logo" width="325" height="330"></div>
+      <ul id="stdList"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="book">
+  <div class="wrap book">
+    <aside>
+      <h2>Book a service.</h2>
+      <p class="lede">Tell us about your vehicle and what you need. We will confirm your appointment by phone.</p>
+      <div class="label" style="color:#0A0A0A">Prefer to talk?</div>
+      <a class="btn" href="tel:" data-tel><span data-phone></span></a>
+    </aside>
+    <form id="bookForm" novalidate>
+      <div class="f"><label for="bName">Full name</label><input id="bName" name="name" autocomplete="name" required></div>
+      <div class="f"><label for="bPhone">Phone</label><input id="bPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required></div>
+      <div class="f"><label for="bVehicle">Vehicle</label><input id="bVehicle" name="vehicle" placeholder="Year, make, model" required></div>
+      <div class="f"><label for="bMiles">Mileage</label><input id="bMiles" name="mileage" inputmode="numeric" placeholder="Approximate"></div>
+      <div class="f"><label for="bService">Service</label><select id="bService" name="service" required></select></div>
+      <div class="f"><label for="bDate">Preferred date</label><input id="bDate" name="date" type="date" required></div>
+      <div class="f full"><label for="bNotes">What are you noticing?</label><textarea id="bNotes" name="notes" placeholder="Sounds, warning lights, when it happens."></textarea></div>
+      <div class="formfoot">
+        <small>All fields except mileage and notes are required.</small>
+        <button class="btn o" type="submit">Request appointment <span class="arrow">→</span></button>
+      </div>
+      <div class="done" id="done" role="status" aria-live="polite">
+        <strong>Request ready. Call the shop to confirm.</strong>
+        <pre id="summary"></pre>
+        <div class="row2">
+          <a class="btn k" href="tel:" data-tel>Call <span data-phone></span></a>
+          <button class="btn" type="button" id="copyBtn">Copy request</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="review" id="review">
+  <div class="wrap">
+    <div>
+      <h2>Leave us a review.</h2>
+      <p>Your feedback helps other drivers choose with confidence. It takes less than a minute.</p>
+    </div>
+    <a class="btn" id="reviewLink" href="#">Write a review <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<section class="band" id="visit" style="border-bottom:0">
+  <div class="wrap">
+    <div class="head">
+      <h2>Visit the shop.</h2>
+      <p class="lede">Drop off by appointment, or call ahead and we will make room.</p>
+    </div>
+    <div class="visit">
+      <div>
+        <div class="label">Location</div>
+        <div class="v" id="addr"></div>
+        <a class="btn" id="dirLink" href="#" style="align-self:flex-start">Get directions <span class="arrow">→</span></a>
+      </div>
+      <div>
+        <div class="label">Hours</div>
+        <div class="hours" id="hours"></div>
+      </div>
+      <div>
+        <div class="label">Contact</div>
+        <div class="v"><a href="tel:" data-tel style="text-decoration:none"><span data-phone></span></a></div>
+        <div class="v" style="font-size:16px;font-weight:500"><a id="mail" href="#"></a></div>
+        <a class="btn k" href="#book" style="align-self:flex-start">Book a service</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <a class="brand" href="#top"><img src="img/brand/fox-mark.png" alt="" width="49" height="40"><span>FOX <b>/</b> Automotive Care</span></a>
+    <nav aria-label="Footer">
+      <a href="#services">Services</a><a href="#process">Process</a><a href="#book">Book</a><a href="#review">Review</a><a href="#visit">Visit</a>
+    </nav>
+    <small>© <span id="yr"></span> Fox Automotive Care. All rights reserved.</small>
+  </div>
+</footer>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>
