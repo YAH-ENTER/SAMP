@@ -10,6 +10,7 @@ relative paths so it can be lifted straight onto its own domain.
 | `pro-roofing/` | PRO Roofing — Lorton, VA roofing contractor, rebuild of proroofingpros.com | Built, waiting on owner answers |
 | `grandior-venue/` | Grandior Event Venue — Chantilly, VA event hall, concept redesign of grandiorvenue.com | Live at <https://yah-enter.github.io/SAMP/grandior-venue/> (noindex); see its `NOTES.md` |
 | `fox-automotive-care/` | Fox Automotive Care — full-service auto repair, SaaS-style one-pager in orange and white | Built, waiting on owner details; see its `NOTES.md` |
+| `notaviva/` | Notaviva Farm Brewery & Winery — Hillsboro, VA, 22-page redesign of notaviva.com in the site's scraped blue with timber tones | Built, waiting on owner answers; see its `NOTES.md` |
 | `letter/` | A digital letter. Not a client build | Live; plays its song locally, silent at the public URL |
 | `_zips/` | Generated delivery zips, one per sample | gitignored |
 
