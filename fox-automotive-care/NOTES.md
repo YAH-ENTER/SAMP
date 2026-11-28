@@ -72,8 +72,9 @@ orange row with a white TODAY tag (real elements, not a pseudo-element).
 
 Only the owner can supply these.
 
-1. **Address and hours.** Still placeholders. Phone (571) 717-4117 and
-   email mfox@foxautomotivecare.com came from the owner and are in. They live in the
+1. **Hours.** Still placeholders. Phone (571) 717-4117, email
+   mfox@foxautomotivecare.com and address 9102 Industry Dr Ste A,
+   Manassas Park, VA 20111 came from the owner and are in. They live in the
    `SHOP` block at the top of `js/site.js` and fill in everywhere from there.
    The Google Maps link the owner sent
    (`https://maps.app.goo.gl/LHeb7ea3HoqrNjSS8`) could not be read at build

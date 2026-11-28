@@ -1,15 +1,15 @@
 /* Fox Automotive Care: content, contact details, hours, booking form. */
 (() => {
 /* ===== BEFORE LAUNCH: shop details =====
-   Phone and email are from the owner. Address and hours are still
-   placeholders (the Maps link could not be read at build time). Fill these in and the
+   Phone, email and address are from the owner. Hours are still
+   placeholders. Fill these in and the
    header, booking panel, visit section, open-now badge and today marker all
    update from this one block. See NOTES.md. */
 const SHOP = {
   phone: "(571) 717-4117",
   email: "mfox@foxautomotivecare.com",
-  street: "Street address",
-  city: "City, ST 00000",
+  street: "9102 Industry Dr Ste A",
+  city: "Manassas Park, VA 20111",
   maps: "https://maps.app.goo.gl/LHeb7ea3HoqrNjSS8",
   review: "https://maps.app.goo.gl/LHeb7ea3HoqrNjSS8",
   // 0 = Sunday ... 6 = Saturday; null = closed. 24h "HH:MM".
