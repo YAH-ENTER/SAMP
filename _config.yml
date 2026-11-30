@@ -36,6 +36,12 @@ exclude:
   - pro-roofing/
   - "pro-roofing/**"
 
+  # fox-automotive-care: unpublished on request (made private). Files stay in
+  # the repo; remove these three lines to put it back online.
+  - fox-automotive-care
+  - fox-automotive-care/
+  - "fox-automotive-care/**"
+
   # developer scripts, no reason to serve them
   - "*.ps1"
   - "*/*.ps1"
